@@ -1,5 +1,21 @@
 # Version History
 
+## 15 December 2022
+
+* Added all graylag geese need zones to Transylvania map
+* Added all Eurasian badger need zones to Transylvania map
+* Added all gray wolf need zones to Transylvania map
+* Added all pheasant need zones to Transylvania map
+* Added all roe deer need zones to Transylvania map
+* Added map scale indicator to Nez Perce Valley and Transylvania maps
+* Added map coordinate indicator to Nez Perce Valley and Transylvania maps
+* Enabled toggling map filter groups by clicking on their headers (Generic and Animals)
+* Enabled closing Settings and map filters by clicking outside of them
+* Enabled closing Settings and map filters by pressing Escape key
+* Implemented custom 404 page
+* Reworked application typography to add support for non-Latin languages
+* Translated application into Chinese (Simplified), Chinese (Traditional), Czech, English, French, German, Hindi, Indonesian, Italian, Japanese, Polish, Russian, Slovak, Spanish and Turkish languages
+* Implemented automatic language switching based on browser's locale
 ## 10 December 2022
 
 * Added all chamois need zones to Transylvania map
