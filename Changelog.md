@@ -2,9 +2,11 @@
 
 ## 15 December 2022
 
-* Added all graylag geese need zones to Transylvania map
 * Added all Eurasian badger need zones to Transylvania map
+* Added all fallow deer need zones to Transylvania map
 * Added all gray wolf need zones to Transylvania map
+* Added all graylag geese need zones to Transylvania map
+* Added all mouflon need zones to Transylvania map
 * Added all pheasant need zones to Transylvania map
 * Added all roe deer need zones to Transylvania map
 * Added map scale indicator to Nez Perce Valley and Transylvania maps
