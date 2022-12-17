@@ -1,28 +1,34 @@
 # Version History
 
+## 16 December 2022
+
+* Added all wild boar need zones to Transylvania map _(by LiquidFire#3737)_
+* Added Transylvania map labels
+* Implemented manual language switching functionality in settings
+
 ## 15 December 2022
 
 * Added all Eurasian badger need zones to Transylvania map
-* Added all fallow deer need zones to Transylvania map
+* Added all fallow deer need zones to Transylvania map _(by LiquidFire#3737)_
 * Added all gray wolf need zones to Transylvania map
 * Added all graylag geese need zones to Transylvania map
-* Added all mouflon need zones to Transylvania map
-* Added all pheasant need zones to Transylvania map
-* Added all roe deer need zones to Transylvania map
+* Added all mouflon need zones to Transylvania map _(by LiquidFire#3737)_
+* Added all pheasant need zones to Transylvania map _(by LiquidFire#3737)_
+* Added all roe deer need zones to Transylvania map _(by LiquidFire#3737)_
 * Added map scale indicator to Nez Perce Valley and Transylvania maps
 * Added map coordinate indicator to Nez Perce Valley and Transylvania maps
-* Enabled toggling map filter groups by clicking on their headers (Generic and Animals)
 * Enabled closing Settings and map filters by clicking outside of them
 * Enabled closing Settings and map filters by pressing Escape key
 * Implemented custom 404 page
 * Reworked application typography to add support for non-Latin languages
 * Translated application into Chinese (Simplified), Chinese (Traditional), Czech, English, French, German, Hindi, Indonesian, Italian, Japanese, Polish, Russian, Slovak, Spanish and Turkish languages
 * Implemented automatic language switching based on browser's locale
+
 ## 10 December 2022
 
 * Added all chamois need zones to Transylvania map
-* Added all red deer need zones to Transylvania map (by LiquidFire#3737)
-* Added all red fox need zones to Transylvania map (by LiquidFire#3737)
+* Added all red deer need zones to Transylvania map _(by LiquidFire#3737)_
+* Added all red fox need zones to Transylvania map _(by LiquidFire#3737)_
 * Added all wild duck need zones to Transylvania map
 * Enabled toggling all generic and animal markers at once by clicking on filter group headers
 * Improved map and marker rendering performance
